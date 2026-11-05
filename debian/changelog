@@ -1,3 +1,9 @@
+scone-wrapper (0.20261105-1) unstable; urgency=low
+
+  * orig with only the files in git
+
+ -- David Villa Alises <David.Villa@gmail.com>  Thu, 05 Nov 2026 00:50:29 +0100
+
 scone-wrapper (0.20210701-1) unstable; urgency=low
 
   * New release
